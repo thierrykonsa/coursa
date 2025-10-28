@@ -1,0 +1,908 @@
+[
+  {
+    "id": 1,
+    "title": "Une si longue lettre",
+    "author": "Mariama Bâ",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Roman épistolaire où Ramatoulaye raconte sa vie après le décès de son mari. L'œuvre dénonce la polygamie et explore les difficultés et aspirations des femmes dans la société sénégalaise, entre tradition et modernité.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 2,
+    "title": "Le Vieux Nègre et la médaille",
+    "author": "Ferdinand Oyono",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Un vieil homme croit recevoir un honneur de l’administration coloniale, mais découvre l’humiliation et la manipulation du système. Le roman critique avec ironie les injustices coloniales et la fausse reconnaissance.",
+    "country": "Cameroun"
+  },
+  {
+    "id": 3,
+    "title": "Les Bouts de bois de Dieu",
+    "author": "Ousmane Sembène",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Ce roman raconte la grève des cheminots africains et leur lutte pour la justice. Il met en avant la solidarité entre les travailleurs et la résistance face à l’oppression coloniale.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 4,
+    "title": "Climbié",
+    "author": "Bernard Dadié",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Autobiographie retraçant le parcours d’un jeune africain confronté aux difficultés d’obtenir une éducation sous le joug colonial. L’œuvre dénonce l’oppression et les obstacles imposés par le système colonial.",
+    "country": "Côte d’Ivoire"
+  },
+  {
+    "id": 5,
+    "title": "L’Enfant noir",
+    "author": "Camara Laye",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Roman autobiographique racontant la jeunesse de l’auteur en Afrique. Il décrit le contraste entre traditions et modernité, et les défis rencontrés par un enfant dans son apprentissage de la vie et de l’identité culturelle.",
+    "country": "Guinée"
+  },
+  {
+    "id": 6,
+    "title": "Candide",
+    "author": "Voltaire",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Candide, jeune homme naïf, voyage à travers le monde et découvre les injustices, absurdités et souffrances humaines. Le récit, ironique et satirique, explore la critique sociale et philosophique de son époque.",
+    "country": "France"
+  },
+  {
+    "id": 7,
+    "title": "En attendant le vote des bêtes sauvages",
+    "author": "Ahmadou Kourouma",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Roman satirique qui raconte les dérives et excès des dictateurs africains. À travers une narration vivante et humoristique, l’auteur dénonce la corruption et la violence politique post-coloniale.",
+    "country": "Côte d’Ivoire"
+  },
+  {
+    "id": 8,
+    "title": "Le Petit Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Conte philosophique où un jeune prince voyage de planète en planète. Il aborde des thèmes universels comme l’amitié, l’amour, la solitude et le regard pur et innocent sur le monde adulte.",
+    "country": "France"
+  },
+  {
+    "id": 9,
+    "title": "Allah n’est pas obligé",
+    "author": "Ahmadou Kourouma",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Un enfant-soldat raconte son quotidien dans un contexte de guerre en Afrique. Le roman mélange cruauté et naïveté, offrant un témoignage poignant sur les conséquences du conflit sur les jeunes et la société.",
+    "country": "Côte d’Ivoire"
+  },
+  {
+    "id": 10,
+    "title": "Germinal",
+    "author": "Émile Zola",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Roman réaliste décrivant la vie des mineurs en France. Il montre la lutte contre l’injustice sociale, la misère ouvrière et la solidarité nécessaire pour résister aux conditions inhumaines.",
+    "country": "France"
+  },
+  {
+    "id": 11,
+    "title": "Cahier d’un retour au pays natal",
+    "author": "Aimé Césaire",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Poème-manifeste où Césaire exprime sa colère contre le colonialisme et revendique sa fierté. L’œuvre mêle lyrisme et engagement politique pour célébrer l’identité noire et la dignité du peuple africain.",
+    "country": "Martinique"
+  },
+  {
+    "id": 12,
+    "title": "Chants d’ombre",
+    "author": "Léopold Sédar Senghor",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Recueil où Senghor célèbre la culture africaine et la beauté du continent. Il dénonce également l’oppression coloniale tout en exaltant l’héritage et la mémoire collective.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 13,
+    "title": "Hosties noires",
+    "author": "Léon-Gontran Damas",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Poèmes dénonçant l’injustice raciale et la discrimination. Damas célèbre l’identité noire et appelle à la prise de conscience politique et culturelle de son peuple.",
+    "country": "Guyane"
+  },
+  {
+    "id": 14,
+    "title": "Discours sur le colonialisme",
+    "author": "Aimé Césaire",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Texte poétique et pamphlétaire dénonçant la barbarie et l’exploitation coloniale. Césaire mêle lyrisme et critique sociale pour éveiller les consciences et dénoncer l’oppression.",
+    "country": "Martinique"
+  },
+  {
+    "id": 15,
+    "title": "Poèmes saturniens",
+    "author": "Paul Verlaine",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Recueil lyrique exprimant les émotions et les passions de Verlaine. L’œuvre explore la mélancolie, la musicalité des vers et les sentiments intimes de l’auteur à travers une poésie délicate.",
+    "country": "France"
+  },
+  {
+    "id": 16,
+    "title": "Les Contemplations",
+    "author": "Victor Hugo",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Recueil où Hugo partage ses réflexions sur la vie, la mort et l’amour. Les poèmes alternent entre deuil, nostalgie et espoir, offrant une profonde méditation sur le temps et l’existence.",
+    "country": "France"
+  },
+  {
+    "id": 17,
+    "title": "Éthiopiques",
+    "author": "Léopold Sédar Senghor",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Recueil poétique célébrant l’harmonie entre l’Afrique et l’universel. Senghor y mêle traditions africaines et vision cosmopolite, explorant l’unité de l’homme et de la nature.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 18,
+    "title": "Illuminations",
+    "author": "Arthur Rimbaud",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Recueil de poèmes en prose où Rimbaud explore l’imaginaire et l’errance. Les textes offrent un mélange de visions oniriques, d’excès poétiques et d’expériences sensorielles uniques.",
+    "country": "France"
+  },
+  {
+    "id": 19,
+    "title": "Les Fleurs du mal",
+    "author": "Charles Baudelaire",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Recueil majeur qui explore la beauté, le mal, la mort et la mélancolie. Baudelaire exprime la tension entre le plaisir et la douleur, l’élévation poétique et la décadence de la société.",
+    "country": "France"
+  },
+  {
+    "id": 20,
+    "title": "Cimetière marin",
+    "author": "Paul Valéry",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Poème méditatif sur la mort, le temps et l’éternité. Valéry réfléchit à la fragilité humaine et à la beauté du monde, mêlant philosophie et contemplation poétique.",
+    "country": "France"
+  }
+  ,
+  {
+    "id": 21,
+    "title": "La parenthèse de sang",
+    "author": "Sony Labou Tansi",
+    "genre": "theatre",
+    "theme": "engagé",
+    "summary": "Pièce dramatique dénonçant la violence politique et la brutalité des régimes dictatoriaux. L’auteur met en scène les tensions sociales et les sacrifices imposés aux individus par le pouvoir.",
+    "country": "Congo"
+  },
+  {
+    "id": 22,
+    "title": "Le pagne noir",
+    "author": "Bernard Dadié",
+    "genre": "theatre",
+    "theme": "engagé",
+    "summary": "Théâtre engagé retraçant la résistance des Africains face à la colonisation. L’œuvre explore les luttes culturelles et politiques, et la dignité des peuples face à l’oppression.",
+    "country": "Côte d’Ivoire"
+  },
+  {
+    "id": 23,
+    "title": "Le Cadavre encerclé",
+    "author": "Kateb Yacine",
+    "genre": "theatre",
+    "theme": "engagé",
+    "summary": "Pièce qui dénonce la colonisation et la répression à travers un style fragmenté et révolté. Elle met en lumière la complexité des conflits et la résistance des individus face à l’injustice.",
+    "country": "Algérie"
+  },
+  {
+    "id": 24,
+    "title": "La Tragédie du roi Christophe",
+    "author": "Aimé Césaire",
+    "genre": "theatre",
+    "theme": "engagé",
+    "summary": "Pièce dramatique qui raconte le règne du roi haïtien Christophe et les défis du pouvoir post-colonial. L’œuvre explore la dictature, la liberté et le poids de l’histoire sur l’individu.",
+    "country": "Martinique"
+  },
+  {
+    "id": 25,
+    "title": "Antigone",
+    "author": "Jean Anouilh",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Réécriture moderne de la tragédie grecque où Antigone se révolte contre la loi injuste. La pièce mêle réflexion sur le devoir, l’amour et la confrontation à l’autorité.",
+    "country": "France"
+  },
+  {
+    "id": 26,
+    "title": "Le Cid",
+    "author": "Pierre Corneille",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Pièce classique où l’honneur et l’amour s’affrontent dans un drame héroïque. Les personnages luttent entre passion et devoir, offrant un récit intense sur la morale et les valeurs sociales.",
+    "country": "France"
+  },
+  {
+    "id": 27,
+    "title": "L’Avare",
+    "author": "Molière",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Comédie où Harpagon est obsédé par son argent, symbole universel de cupidité. La pièce illustre avec humour et ironie les contradictions humaines et les travers sociaux.",
+    "country": "France"
+  },
+  {
+    "id": 28,
+    "title": "Phèdre",
+    "author": "Jean Racine",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Tragédie classique racontant la passion interdite de Phèdre pour Hippolyte. Racine explore la fatalité, le destin et les conflits intérieurs des personnages avec intensité dramatique.",
+    "country": "France"
+  },
+  {
+    "id": 29,
+    "title": "Roméo et Juliette",
+    "author": "William Shakespeare",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Tragédie d’amour universelle où deux jeunes amants sont confrontés à la haine de leurs familles. La pièce explore les thèmes de l’amour, du conflit et du destin tragique.",
+    "country": "Angleterre"
+  },
+  {
+    "id": 30,
+    "title": "Hamlet",
+    "author": "William Shakespeare",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Tragédie où le prince Hamlet cherche à venger l’assassinat de son père. L’œuvre explore la folie, la trahison et les dilemmes moraux au sein d’un royaume en crise.",
+    "country": "Angleterre"
+  },
+  {
+    "id": 31,
+    "title": "Les Soleils des indépendances",
+    "author": "Ahmadou Kourouma",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Un homme vit les désillusions des indépendances africaines, confronté à la corruption et aux traditions étouffantes. Le roman critique les illusions politiques et les conséquences sociales du pouvoir post-colonial.",
+    "country": "Côte d’Ivoire"
+  },
+  {
+    "id": 32,
+    "title": "Monnè, outrages et défis",
+    "author": "Ahmadou Kourouma",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Récit historique retraçant les humiliations subies par un peuple africain sous la colonisation. L’œuvre montre la résistance, la dignité et les combats du quotidien face à l’oppression.",
+    "country": "Côte d’Ivoire"
+  },
+  {
+    "id": 33,
+    "title": "La Noire de…",
+    "author": "Ousmane Sembène",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Une domestique africaine en France découvre la dure réalité de l’exploitation et du racisme. Le roman explore le déracinement, la condition des migrants et les inégalités sociales.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 34,
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Roman social mettant en scène Jean Valjean et la lutte pour la justice et la rédemption. Hugo décrit les inégalités sociales, la misère et la solidarité dans la société française du XIXe siècle.",
+    "country": "France"
+  },
+  {
+    "id": 35,
+    "title": "La Peste",
+    "author": "Albert Camus",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "À Oran, une épidémie révèle la fragilité humaine et la solidarité face à l’absurde. Camus explore la condition humaine et la lutte contre le mal dans un monde incompréhensible.",
+    "country": "France"
+  },
+  {
+    "id": 36,
+    "title": "La Vie et demie",
+    "author": "Sony Labou Tansi",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Roman satirique et fantastique critiquant les dictatures africaines. L’auteur mêle humour, ironie et critique sociale pour dénoncer les abus de pouvoir et les injustices.",
+    "country": "Congo"
+  },
+  {
+    "id": 37,
+    "title": "Voyage au centre de la Terre",
+    "author": "Jules Verne",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Un professeur et son neveu explorent un monde souterrain extraordinaire. L’aventure mêle science, imagination et découverte, offrant un récit captivant et scientifique.",
+    "country": "France"
+  },
+  {
+    "id": 38,
+    "title": "Mémoires d’une jeune fille rangée",
+    "author": "Simone de Beauvoir",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Récit autobiographique d’une femme en quête de liberté intellectuelle et sociale. L’œuvre explore le passage de l’enfance à l’âge adulte et la construction d’une identité indépendante.",
+    "country": "France"
+  },
+  {
+    "id": 39,
+    "title": "Le Monde s’effondre",
+    "author": "Chinua Achebe",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Un chef de clan igbo voit son univers bouleversé par l’arrivée des colons européens. Le roman examine le choc culturel, la tradition et l’impact destructeur du colonialisme sur les sociétés africaines.",
+    "country": "Nigéria"
+  },
+  {
+    "id": 40,
+    "title": "Poèmes d’amour",
+    "author": "Birago Diop",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Recueil poétique où la voix africaine s’élève entre héritage ancestral et modernité. Les poèmes célèbrent la culture, l’amour et la résistance face aux oppressions sociales.",
+    "country": "Sénégal"
+  }
+  ,
+  {
+    "id": 41,
+    "title": "Prière d’un petit enfant nègre",
+    "author": "Guy Tirolien",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Un enfant exprime le refus de l’assimilation et revendique son identité. Le poème dénonce les pressions coloniales et célèbre la dignité et la fierté de la jeunesse africaine.",
+    "country": "Guadeloupe"
+  },
+  {
+    "id": 42,
+    "title": "Afrique, ma terre",
+    "author": "David Diop",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Poèmes exaltant l’Afrique meurtrie mais pleine d’espoir. L’auteur met en lumière la beauté du continent et la force de ses habitants face aux épreuves de l’histoire.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 43,
+    "title": "Poèmes barbares",
+    "author": "Leconte de Lisle",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Poèmes riches en exotisme et en visions mythiques de peuples lointains. Lisle explore la grandeur et le mystère des civilisations anciennes avec un langage poétique majestueux.",
+    "country": "France"
+  },
+  {
+    "id": 44,
+    "title": "Le Bateau ivre",
+    "author": "Arthur Rimbaud",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Poème symboliste où un bateau devient métaphore de la liberté poétique. Rimbaud déploie des images fortes et des sensations intenses pour exprimer l’évasion et l’imaginaire.",
+    "country": "France"
+  },
+  {
+    "id": 45,
+    "title": "Les Châtiments",
+    "author": "Victor Hugo",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Recueil satirique où Hugo dénonce la tyrannie de Napoléon III. Le poète allie critique politique, passion et puissance lyrique pour mobiliser la conscience du lecteur.",
+    "country": "France"
+  },
+  {
+    "id": 46,
+    "title": "Le Dormeur du val",
+    "author": "Arthur Rimbaud",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Poème réaliste et tragique sur un soldat mort dans un paysage paisible. Rimbaud joue avec l’ironie et la beauté de la nature pour intensifier l’effet dramatique.",
+    "country": "France"
+  },
+  {
+    "id": 47,
+    "title": "Poèmes de prison",
+    "author": "Ngugi wa Thiong’o",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Poèmes écrits en détention dénonçant l’oppression et appelant à la résistance. Ngugi exprime la lutte pour la liberté et la justice à travers une voix puissante et militante.",
+    "country": "Kenya"
+  },
+  {
+    "id": 48,
+    "title": "La Naissance du jour",
+    "author": "Colette",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Texte poétique où Colette évoque la nature, la sensualité et le temps qui passe. Elle peint avec subtilité les émotions et les impressions de la vie quotidienne.",
+    "country": "France"
+  },
+  {
+    "id": 49,
+    "title": "Femme noire",
+    "author": "Léopold Sédar Senghor",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Poème emblématique de la négritude célébrant la femme africaine. Senghor mêle lyrisme, amour et fierté culturelle pour rendre hommage à l’identité noire.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 50,
+    "title": "Le Roi se meurt",
+    "author": "Eugène Ionesco",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Pièce absurde où un roi refuse sa mort annoncée, reflet de la condition humaine. Ionesco explore l’absurde, le temps et la fragilité de l’existence avec humour et ironie.",
+    "country": "France"
+  },
+  {
+    "id": 51,
+    "title": "La Machine infernale",
+    "author": "Jean Cocteau",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Réinterprétation moderne du mythe d’Œdipe entre destin et imagination. La pièce mêle tragédie, poésie et réflexion sur le pouvoir et la fatalité humaine.",
+    "country": "France"
+  },
+  {
+    "id": 52,
+    "title": "La Guerre de Troie n’aura pas lieu",
+    "author": "Jean Giraudoux",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Pièce pacifiste où l’on tente d’éviter un conflit voué à éclater. L’auteur explore le destin, la diplomatie et la fragilité des relations humaines avec subtilité.",
+    "country": "France"
+  },
+  {
+    "id": 53,
+    "title": "L’Otage",
+    "author": "Paul Claudel",
+    "genre": "theatre",
+    "theme": "engagé",
+    "summary": "Pièce sur les sacrifices politiques et religieux au nom de la foi. Claudel montre la tension entre croyance, morale et pouvoir à travers des personnages profondément humains.",
+    "country": "France"
+  },
+  {
+    "id": 54,
+    "title": "Le Cercle de craie caucasien",
+    "author": "Bertolt Brecht",
+    "genre": "theatre",
+    "theme": "engagé",
+    "summary": "Fable théâtrale dénonçant les injustices sociales et valorisant la solidarité. Brecht mélange humour, morale et engagement politique dans une narration captivante.",
+    "country": "Allemagne"
+  },
+  {
+    "id": 55,
+    "title": "Misterioso-119",
+    "author": "Sony Labou Tansi",
+    "genre": "theatre",
+    "theme": "engagé",
+    "summary": "Théâtre politique dénonçant la violence des régimes dictatoriaux africains. L’auteur utilise satire, ironie et tension dramatique pour critiquer le pouvoir.",
+    "country": "Congo"
+  },
+  {
+    "id": 56,
+    "title": "La Tempête",
+    "author": "William Shakespeare",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Pièce fantastique où Prospero utilise la magie pour rétablir l’ordre et pardonner. Shakespeare explore le pouvoir, la réconciliation et les forces surnaturelles dans un monde merveilleux.",
+    "country": "Angleterre"
+  },
+  {
+    "id": 57,
+    "title": "Macbeth",
+    "author": "William Shakespeare",
+    "genre": "theatre",
+    "theme": "engagé",
+    "summary": "Tragédie sombre où l’ambition conduit un roi au meurtre et à la folie. L’œuvre explore la culpabilité, le pouvoir et la corruption dans un récit intense et dramatique.",
+    "country": "Angleterre"
+  },
+  {
+    "id": 58,
+    "title": "Le Balcon",
+    "author": "Jean Genet",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Pièce provocatrice où un bordel devient le miroir du pouvoir et des illusions. Genet questionne l’autorité, la société et la morale avec audace et poésie.",
+    "country": "France"
+  },
+  {
+    "id": 59,
+    "title": "Electre",
+    "author": "Sophocle",
+    "genre": "theatre",
+    "theme": "imaginatif",
+    "summary": "Tragédie grecque sur la vengeance et les conflits familiaux. Sophocle explore la fatalité, la justice et les passions humaines dans un drame puissant et intense.",
+    "country": "Grèce"
+  },
+  {
+    "id": 60,
+    "title": "Équatoria",
+    "author": "Tierno Monénembo",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Récit évoquant la mémoire africaine et les cicatrices de l’histoire coloniale. L’auteur met en lumière l’identité, la mémoire collective et les luttes des peuples africains.",
+    "country": "Guinée"
+  }
+  ,
+  {
+    "id": 61,
+    "title": "Le Soleil des mensonges",
+    "author": "Aminata Traoré",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Roman dénonçant les faux-semblants de l’indépendance et la corruption. L’auteur explore les frustrations des populations et la lutte pour la justice sociale en Afrique.",
+    "country": "Mali"
+  },
+  {
+    "id": 62,
+    "title": "La Côte oubliée",
+    "author": "Abdoulaye Cissé",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Une famille tente de survivre face à l’exploitation économique et politique. Le roman met en lumière la résistance des populations locales et leur solidarité.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 63,
+    "title": "Les Voix du fleuve",
+    "author": "Fatou Diome",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Récit sur les migrations et les injustices sociales. L’auteur décrit la quête d’identité et le combat pour une vie meilleure au sein de sociétés inégalitaires.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 64,
+    "title": "Terre et chaînes",
+    "author": "Boubacar Boris Diop",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Roman dénonçant les injustices de la société post-coloniale. Il explore la pauvreté, l’exploitation et la résistance des communautés africaines.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 65,
+    "title": "Le Cri des oubliés",
+    "author": "Amadou Hampâté Bâ",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Une fresque sur les traditions et la colonisation. L’auteur met en avant la mémoire collective et les luttes pour la dignité et la justice sociale.",
+    "country": "Mali"
+  },
+  {
+    "id": 66,
+    "title": "Au cœur des ténèbres africaines",
+    "author": "Tahar Ben Jelloun",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Roman explorant les abus du pouvoir et la misère des populations. L’auteur dénonce la corruption, les dictatures et les injustices sociales sur le continent.",
+    "country": "Maroc"
+  },
+  {
+    "id": 67,
+    "title": "Les Racines du silence",
+    "author": "Assia Djebar",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Récit sur la condition féminine et la résistance culturelle. L’auteur explore les silences imposés par la société et le combat pour la liberté et la voix des femmes.",
+    "country": "Algérie"
+  },
+  {
+    "id": 68,
+    "title": "Le Vent du destin",
+    "author": "Sony Labou Tansi",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Roman politique dénonçant les régimes oppressifs. L’auteur mêle réalisme et satire pour montrer la lutte des peuples face à l’injustice et la tyrannie.",
+    "country": "Congo"
+  },
+  {
+    "id": 69,
+    "title": "Les Ombres du passé",
+    "author": "Chinua Achebe",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Récit d’une communauté confrontée aux bouleversements historiques. L’auteur explore la mémoire, l’identité et la résistance face aux colonisateurs et aux traditions perdues.",
+    "country": "Nigéria"
+  },
+  {
+    "id": 70,
+    "title": "La Route de la liberté",
+    "author": "Ngugi wa Thiong’o",
+    "genre": "roman",
+    "theme": "engagé",
+    "summary": "Roman sur la lutte pour l’indépendance et la justice sociale. L’auteur met en lumière la résistance populaire et le combat contre l’oppression et l’injustice.",
+    "country": "Kenya"
+  },
+  {
+    "id": 71,
+    "title": "Les Mondes parallèles",
+    "author": "Jules Verne",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Un scientifique découvre un univers parallèle où tout est possible. L’auteur mêle aventure, sciences et imagination pour captiver le lecteur.",
+    "country": "France"
+  },
+  {
+    "id": 72,
+    "title": "Le Royaume des songes",
+    "author": "Italo Calvino",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Un monde fantastique où la réalité et le rêve se confondent. L’auteur explore la magie, l’étrangeté et les limites de l’imagination humaine.",
+    "country": "Italie"
+  },
+  {
+    "id": 73,
+    "title": "Les Voyageurs du temps",
+    "author": "H. G. Wells",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Récit d’un scientifique qui voyage dans le futur. L’auteur questionne le progrès, la société et le destin de l’humanité à travers une aventure captivante.",
+    "country": "Angleterre"
+  },
+  {
+    "id": 74,
+    "title": "La Cité engloutie",
+    "author": "Jules Verne",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Des explorateurs découvrent une cité sous-marine oubliée. L’auteur mêle aventure, mystère et technologie pour créer un récit fascinant et immersif.",
+    "country": "France"
+  },
+  {
+    "id": 75,
+    "title": "Le Voyageur étoilé",
+    "author": "André Laurie",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Un explorateur parcourt l’espace à la recherche de civilisations inconnues. L’auteur combine science, aventure et imagination pour un récit extraordinaire.",
+    "country": "France"
+  },
+  {
+    "id": 76,
+    "title": "L’Île mystérieuse",
+    "author": "Jules Verne",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Un groupe de naufragés découvre une île pleine de secrets et d’inventions. L’auteur mêle survie, découverte et fantastique dans un récit palpitant.",
+    "country": "France"
+  },
+  {
+    "id": 77,
+    "title": "Le Labyrinthe des rêves",
+    "author": "Michel Zevaco",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Récit d’aventures dans un monde onirique. L’auteur explore le fantastique et les mystères des rêves à travers une écriture immersive et captivante.",
+    "country": "France"
+  },
+  {
+    "id": 78,
+    "title": "Les Chroniques de l’infini",
+    "author": "Edgar Rice Burroughs",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Un héros parcourt des planètes et découvre des civilisations extraordinaires. L’auteur combine action, imagination et suspense pour un récit épique.",
+    "country": "États-Unis"
+  },
+  {
+    "id": 79,
+    "title": "Le Royaume flottant",
+    "author": "Philip Pullman",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Une cité magique suspendue dans le ciel devient le théâtre d’aventures et de conflits. L’auteur mêle fantasy, imagination et réflexion sur le pouvoir et la liberté.",
+    "country": "Angleterre"
+  },
+  {
+    "id": 80,
+    "title": "L’Odyssée des étoiles",
+    "author": "Isaac Asimov",
+    "genre": "roman",
+    "theme": "imaginatif",
+    "summary": "Une expédition spatiale explore des mondes inconnus et des sociétés futuristes. L’auteur questionne le progrès scientifique et la place de l’humanité dans l’univers.",
+    "country": "États-Unis"
+  }
+  ,
+  {
+    "id": 81,
+    "title": "Éclats de révolte",
+    "author": "Aminata Sow Fall",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Recueil poétique dénonçant l’injustice sociale et la corruption. L’auteur met en lumière les luttes quotidiennes et la voix des opprimés en Afrique.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 82,
+    "title": "Chants de résistance",
+    "author": "David Diop",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Poèmes puissants sur la lutte contre le colonialisme et l’oppression. L’auteur explore l’identité africaine et la fierté collective dans ses vers engagés.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 83,
+    "title": "Voix des oubliés",
+    "author": "Sony Labou Tansi",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Un recueil qui dénonce la violence politique et sociale. Chaque poème reflète la souffrance des populations et leur espoir de justice et de liberté.",
+    "country": "Congo"
+  },
+  {
+    "id": 84,
+    "title": "Rivages de l’âme",
+    "author": "Léon-Gontran Damas",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Poèmes qui confrontent le racisme et célèbrent l’identité noire. L’auteur mêle émotion et critique sociale pour éveiller la conscience collective.",
+    "country": "Guyane"
+  },
+  {
+    "id": 85,
+    "title": "Terres en colère",
+    "author": "Aimé Césaire",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Recueil où la colère contre le colonialisme se mêle à la fierté culturelle. Chaque poème est un appel à la dignité et à la résistance.",
+    "country": "Martinique"
+  },
+  {
+    "id": 86,
+    "title": "Paroles de feu",
+    "author": "Birago Diop",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Poèmes dénonçant les injustices et exaltant la culture africaine. L’auteur explore les traditions et les combats contemporains dans des vers vibrants.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 87,
+    "title": "Échos des chaînes",
+    "author": "Guy Tirolien",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Récit poétique de résistance et d’affirmation identitaire. L’auteur traite des oppressions coloniales et des luttes pour la liberté et la justice.",
+    "country": "Guadeloupe"
+  },
+  {
+    "id": 88,
+    "title": "La Terre blessée",
+    "author": "David Diop",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Poèmes sur la violence de l’histoire et la résilience des peuples. Chaque vers célèbre la mémoire collective et la lutte contre l’injustice.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 89,
+    "title": "Paroles africaines",
+    "author": "Léopold Sédar Senghor",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Recueil où la fierté africaine et la dénonciation coloniale se rencontrent. Senghor mélange lyrisme et engagement social pour toucher le lecteur.",
+    "country": "Sénégal"
+  },
+  {
+    "id": 90,
+    "title": "Résistance en vers",
+    "author": "Ngugi wa Thiong’o",
+    "genre": "poesie",
+    "theme": "engagé",
+    "summary": "Poèmes sur l’oppression et la lutte pour la liberté. L’auteur explore l’impact du colonialisme et la force des communautés africaines à travers le langage poétique.",
+    "country": "Kenya"
+  },
+  {
+    "id": 91,
+    "title": "Rêves et mystères",
+    "author": "Arthur Rimbaud",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Recueil où l’imaginaire prend le dessus sur le réel. L’auteur explore la symbolique des rêves et l’intensité des émotions à travers des images poétiques fascinantes.",
+    "country": "France"
+  },
+  {
+    "id": 92,
+    "title": "Étoiles vagabondes",
+    "author": "Paul Verlaine",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Poèmes lyriques où la musicalité des mots transporte le lecteur. L’auteur joue avec le rythme et les sonorités pour créer une atmosphère poétique unique.",
+    "country": "France"
+  },
+  {
+    "id": 93,
+    "title": "Les Jardins secrets",
+    "author": "Victor Hugo",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Récit poétique mêlant nature et émotion. Hugo explore les sentiments humains et les paysages imaginaires pour captiver et émouvoir le lecteur.",
+    "country": "France"
+  },
+  {
+    "id": 94,
+    "title": "Ombres et lumières",
+    "author": "Charles Baudelaire",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Recueil qui explore la beauté et la mélancolie. L’auteur mêle spleen et exaltation dans une quête poétique de l’infini et du sublime.",
+    "country": "France"
+  },
+  {
+    "id": 95,
+    "title": "La Danse des songes",
+    "author": "Arthur Rimbaud",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Poèmes qui plongent dans l’imaginaire et le fantastique. L’auteur propose un voyage intérieur où les visions et les émotions se mêlent intensément.",
+    "country": "France"
+  },
+  {
+    "id": 96,
+    "title": "Miroirs du monde",
+    "author": "Léon-Gontran Damas",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Recueil poétique où l’auteur joue avec les perceptions et les visions du monde. L’imaginaire se mêle aux émotions pour créer des images saisissantes.",
+    "country": "Guyane"
+  },
+  {
+    "id": 97,
+    "title": "Le Vent des songes",
+    "author": "Paul Valéry",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Poèmes explorant la nature et la pensée. L’auteur mêle réflexion philosophique et images poétiques pour offrir un voyage unique dans l’imagination.",
+    "country": "France"
+  },
+  {
+    "id": 98,
+    "title": "La Mer enchantée",
+    "author": "Colette",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Recueil poétique inspiré par la mer et ses mystères. L’auteur évoque la beauté, la sensualité et la puissance de la nature dans des vers captivants.",
+    "country": "France"
+  },
+  {
+    "id": 99,
+    "title": "Les Rêves suspendus",
+    "author": "Victor Hugo",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Poèmes qui explorent le temps, la mémoire et l’imaginaire. Hugo mêle lyrisme et vision fantastique pour captiver le lecteur et stimuler son imagination.",
+    "country": "France"
+  },
+  {
+    "id": 100,
+    "title": "Horizons inconnus",
+    "author": "Arthur Rimbaud",
+    "genre": "poesie",
+    "theme": "imaginatif",
+    "summary": "Récit poétique qui transporte dans des mondes fantastiques. L’auteur explore l’inconnu, les visions et les émotions à travers des vers innovants et puissants.",
+    "country": "France"
+  }
+
+]
+  

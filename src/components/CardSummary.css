@@ -1,0 +1,58 @@
+.card {
+  background: #fff;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  position: relative;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 8px 18px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.card .author {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.card .text {
+  font-size: 1rem;
+  color: #333;
+}
+
+.green-border {
+  border-color: green;
+}
+
+.blue-border {
+  border-color: blue;
+}
+
+.tag {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  color: white;
+  font-weight: bold;
+}
+
+.green-tag {
+  background: green;
+}
+
+.blue-tag {
+  background: blue;
+}
